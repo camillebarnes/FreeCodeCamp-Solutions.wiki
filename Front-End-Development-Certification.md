@@ -14,5 +14,5 @@ To pass the test on this challenge, change your h1 element's text to say Hello W
 
 Add an h2 tag that says "CatPhotoApp" to create a second HTML element below your "Hello World" h1 element.
 `<h1>Hello World</h1>
- <h2>CatPhotoApp</h2>
-***
+<h2>CatPhotoApp</h2>`
+
