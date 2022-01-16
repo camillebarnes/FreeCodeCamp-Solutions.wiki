@@ -20,7 +20,6 @@ Add an h2 tag that says "CatPhotoApp" to create a second HTML element below your
 p elements are the preferred element for normal-sized paragraph text on websites. P is short for "paragraph".
 
 You can create a p element like so: <p>I'm a p tag!</p>.
-<p>I'm a p tag!</p>.
 
 <h1>Hello World</h1>
 <h2>CatPhotoApp</h2>
@@ -29,14 +28,14 @@ You can create a p element like so: <p>I'm a p tag!</p>.
 
 
 
-Uncomment HTML
+# Uncomment HTML
 Given that there are two ways to write comments in JavaScript:
 
 Using //
 Using <!-- text -->
 You can easily uncomment by just removing the comment elements.
 
-Comment out HTML
+# Comment out HTML
 Commenting is a way that you can leave comments within your code without affecting the code itself.
 
 It is also a convenient way to make code inactive without having to delete it entirely.
@@ -50,7 +49,9 @@ You can start a comment with <!-- and end a comment with -->.
 
 <p>Hello Paragraph</p>
 -->
-Fill in the Blank with Placeholder Text
+
+
+# Fill in the Blank with Placeholder Text
 Web developers traditionally use lorem ipsum text as placeholder text. It's called lorem ipsum text because those are the first two words of a famous passage by Cicero of Ancient Rome.
 
 lorem ipsum text has been used as placeholder text by typesetters since the 16th century, and this tradition continues on the web.
@@ -60,10 +61,13 @@ lorem ipsum text has been used as placeholder text by typesetters since the 16th
 <h2>CatPhotoApp</h2>
 
 <p>Kitty ipsum dolor sit amet, shed everywhere shed everywhere stretching attack your ankles chase the red dot, hairball run catnip eat the grass sniff.</p>
-Delete HTML Elements
+
+
+
+# Delete HTML Elements
 Deleting elements is very simple. All you have to do is remove everything from the opening to the closing of the element and it will be removed. No extra code is needed.
 
-Change the Color of Text
+# Change the Color of Text
 CSS allows us to change many styles. To change the color of an element we use color.
 
 Here's how you would set your h2 element's text color to blue: <h2 style="color: blue">CatPhotoApp</h2>.
@@ -71,7 +75,9 @@ Here's how you would set your h2 element's text color to blue: <h2 style="color:
 <h2 style="color: red">CatPhotoApp</h2>
 
 <p>Kitty ipsum dolor sit amet, shed everywhere shed everywhere stretching attack your ankles chase the red dot, hairball run catnip eat the grass sniff.</p>
-Use CSS Selectors to Style Elements
+
+
+# Use CSS Selectors to Style Elements
 Instead of giving style attributes one by one, we can do this to multiple elements at the same time.
 
 You can create a style element like this: <style></style>.
@@ -89,7 +95,9 @@ h2{
 <h2>CatPhotoApp</h2>
 
 <p>Kitty ipsum dolor sit amet, shed everywhere shed everywhere stretching attack your ankles chase the red dot, hairball run catnip eat the grass sniff.</p>
-Use a CSS Class to Style an Element
+
+
+# Use a CSS Class to Style an Element
 Classes are reusable styles that can be added to HTML elements. You can apply a class to an HTML element like this: <h2 class="blue-text">CatPhotoApp</h2>.
 
 Note that in your CSS style element, classes should start with a period. In your HTML elements' class declarations, classes shouldn't start with a period.
@@ -103,7 +111,9 @@ Note that in your CSS style element, classes should start with a period. In your
 <h2 class="red-text">CatPhotoApp</h2>
 
 <p>Kitty ipsum dolor sit amet, shed everywhere shed everywhere stretching attack your ankles chase the red dot, hairball run catnip eat the grass sniff.</p>
-Style Multiple Elements with a CSS Class
+
+
+# Style Multiple Elements with a CSS Class
 You can attach classes to HTML elements by using class="your-class-here" within the relevant element's opening tag.
 
 CSS selectors require a period at the beginning like this: .blue-text { color: blue; }, but that class declarations don't use a period, like this: <h2 class="blue-text">CatPhotoApp<h2>.
@@ -117,7 +127,9 @@ CSS selectors require a period at the beginning like this: .blue-text { color: b
 <h2 class="red-text">CatPhotoApp</h2>
 
 <p class="red-text">Kitty ipsum dolor sit amet, shed everywhere shed everywhere stretching attack your ankles chase the red dot, hairball run catnip eat the grass sniff.</p>
-Change the Font Size of an Element
+
+
+# Change the Font Size of an Element
 Font size is controlled by the font-size CSS attribute, like this: h1 { font-size: 30px; }.
 
 <style>
@@ -133,7 +145,9 @@ Font size is controlled by the font-size CSS attribute, like this: h1 { font-siz
 
 <p class="red-text">Kitty ipsum dolor sit amet, shed everywhere shed everywhere stretching attack your ankles chase the red dot, hairball run catnip eat the grass sniff.</p>
 <p >Purr jump eat the grass rip the couch scratched sunbathe, shed everywhere rip the couch sleep in the sink fluffy fur catnip scratched.</p>
-Set the Font Family of an Element
+
+
+# Set the Font Family of an Element
 You can set an element's font by using the font-family attribute.
 
 For example, if you wanted to set your h2 element's font to Sans-serif, you would use the following CSS: h2 { font-family: Sans-serif; }.
@@ -153,7 +167,9 @@ For example, if you wanted to set your h2 element's font to Sans-serif, you woul
 
 <p class="red-text">Kitty ipsum dolor sit amet, shed everywhere shed everywhere stretching attack your ankles chase the red dot, hairball run catnip eat the grass sniff.</p>
 <p>Purr jump eat the grass rip the couch scratched sunbathe, shed everywhere rip the couch sleep in the sink fluffy fur catnip scratched.</p>
-Import a Google Font
+
+
+# Import a Google Font
 To import a font from Google or any other site, this is the format that you should follow: <link href="http://fonts.googleapis.com/css?family=Lobster" rel="stylesheet" type="text/css">
 
 <link href="http://fonts.googleapis.com/css?family=Lobster" rel="stylesheet" type="text/css">
@@ -176,7 +192,9 @@ To import a font from Google or any other site, this is the format that you shou
 
 <p class="red-text">Kitty ipsum dolor sit amet, shed everywhere shed everywhere stretching attack your ankles chase the red dot, hairball run catnip eat the grass sniff.</p>
 <p class="red-text">Purr jump eat the grass rip the couch scratched sunbathe, shed everywhere rip the couch sleep in the sink fluffy fur catnip scratched.</p>
-Specify How Fonts Should Degrade
+
+
+# Specify How Fonts Should Degrade
 There are several default fonts that are available in all browsers. These include Monospace, Serif and Sans-Serif.
 
 For example, if you wanted an element to use the Helvetica font, but also degrade to the Sans-Serif font when Helvetica wasn't available, you could use this CSS style: p { font-family: Helvetica, Sans-Serif; }.
@@ -201,7 +219,9 @@ For example, if you wanted an element to use the Helvetica font, but also degrad
 
 <p class="red-text">Kitty ipsum dolor sit amet, shed everywhere shed everywhere stretching attack your ankles chase the red dot, hairball run catnip eat the grass sniff.</p>
 <p class="red-text">Purr jump eat the grass rip the couch scratched sunbathe, shed everywhere rip the couch sleep in the sink fluffy fur catnip scratched.</p>
-Add Images to your Website
+
+
+# Add Images to your Website
 You can add images to your website by using the img element, and point to an specific image's URL using the src attribute.
 
 An example of this would be <img src="www.your-image-source.com/your-image.jpg">. Note that in most cases, img elements are self-closing.
@@ -226,7 +246,9 @@ An example of this would be <img src="www.your-image-source.com/your-image.jpg">
 <img src = "https://bit.ly/fcc-relaxing-cat">
 <p class="red-text">Kitty ipsum dolor sit amet, shed everywhere shed everywhere stretching attack your ankles chase the red dot, hairball run catnip eat the grass sniff.</p>
 <p class="red-text">Purr jump eat the grass rip the couch scratched sunbathe, shed everywhere rip the couch sleep in the sink fluffy fur catnip scratched.</p>
-Size your Images
+
+
+# Size your Images
 CSS has an attribute called width that controls an element's width. Just like with fonts, we'll use px (pixels) to specify the image's width.
 
 For example, if we wanted to create a CSS class called larger-image that gave HTML elements a width of 500 pixels, we'd use: <style> .larger-image { width: 500px; } </style>.
@@ -257,7 +279,9 @@ For example, if we wanted to create a CSS class called larger-image that gave HT
 
 <p class="red-text">Kitty ipsum dolor sit amet, shed everywhere shed everywhere stretching attack your ankles chase the red dot, hairball run catnip eat the grass sniff.</p>
 <p class="red-text">Purr jump eat the grass rip the couch scratched sunbathe, shed everywhere rip the couch sleep in the sink fluffy fur catnip scratched.</p>
-Add Borders Around your Elements
+
+
+# Add Borders Around your Elements
 CSS borders have attributes like style, color and width.
 
 For example, if we wanted to create a red, 5 pixel border around an HTML element, we could use this class: <style> .thin-red-border { border-color: red; border-width: 5px; border-style: solid; } </style>.
@@ -294,7 +318,9 @@ For example, if we wanted to create a red, 5 pixel border around an HTML element
 
 <p class="red-text">Kitty ipsum dolor sit amet, shed everywhere shed everywhere stretching attack your ankles chase the red dot, hairball run catnip eat the grass sniff.</p>
 <p class="red-text">Purr jump eat the grass rip the couch scratched sunbathe, shed everywhere rip the couch sleep in the sink fluffy fur catnip scratched.</p>
-Add Rounded Corners with a Border Radius
+
+
+# Add Rounded Corners with a Border Radius
 To make round corners it is all about border-radius and pixels.
 
 You can specify a border-radius with pixels. This will affect how rounded the corners are.
@@ -314,30 +340,36 @@ You can also use percentage to border-radius to make things round.
   border-style: solid;
   border-radius: 50%;
 }
-Link to External Pages with Anchor Elements
+
+
+# Link to External Pages with Anchor Elements
 a elements, also known as anchor elements, are used to link to content outside of the current page.
 
 Here's an example: <p>Here's a <a href="http://freecodecamp.com"> link to Free Code Camp</a> for you to follow.</p>.
 
-Nest an Anchor Element within a Paragraph
+# Nest an Anchor Element within a Paragraph
 Nesting is simple, just add one element inside another: <p> click here for <a href="http://www.catphotoapp.com">cat photos</a></p>
 
-Make Dead Links using the Hash Symbol
+
+# Make Dead Links using the Hash Symbol
 Replace your a element's href attribute with a #, also known as a hash symbol, to turn it into a dead link. Sometimes you want to add a elements to your website before you know where they will link.
 
 This is also handy when you're changing the behavior of a link using jQuery, which we'll learn about later.
 
-Turn an Image into a Link
+
+# Turn an Image into a Link
 Creating images that link to things is essential and one of the most used things in Web Dev. Nest your image within an a element. Here's an example: <a href="#"><img src="http://bit.ly/fcc-running-cats"/></a>.
 
-Add Alt Text to an Image for Accessibility
+
+# Add Alt Text to an Image for Accessibility
 alt attributes, also known as alt text, are what browsers will display if they fail to load the image. alt attributes are also important for blind or visually impaired users to understand what an image portrays. And search engines also look at alt attributes.
 
 In short, every image should have an alt attribute!
 
 You can add an alt attribute right in the img element like this: <img src="www.your-image-source.com/your-image.jpg" alt="your alt text"/>.
 
-Create a Bulleted Unordered List
+
+# Create a Bulleted Unordered List
 HTML has a special element for creating unordered lists, or bullet point-style lists.
 
 Unordered lists start with a <ul> element. Then they contain some number of <li> elements.
@@ -350,7 +382,8 @@ For example:
 </ul>
 would create a bullet point-style list of "milk" and "cheese".
 
-Create an Ordered List
+
+# Create an Ordered List
 HTML has a special element for creating ordered lists, or numbered-style lists.
 
 Ordered lists start with a <ol> element. Then they contain some number of <li> elements.
@@ -363,7 +396,8 @@ For example:
 </ol>
 would create a numbered list of "hydrogen" and "helium".
 
-Create a Text Field
+
+# Create a Text Field
 Text inputs are a convenient way to get input from your user.
 
 You can create one like this: <input type="text">. Note that input elements are self-closing.
@@ -375,12 +409,14 @@ You can create placeholder text like so: <input type="text" placeholder="this is
 
 <input type="text" placeholder="cat photo URL">
 
-Create a Form Element
+
+# Create a Form Element
 You can build web forms that actually submit data to a server using nothing more than pure HTML. You can do this by specifying an action on your form element. For example: <form action="/url-where-you-want-to-submit-form-data"></form>.
 
 <form action="/submit-cat-photo"><input type="text" placeholder="cat photo URL"></form>
 
-Add a Submit Button to a Form
+
+# Add a Submit Button to a Form
 You will need to create a button element. Here's an example submit button: <button type="submit">this button submits the form</button>.
 
 <form action="/submit-cat-photo">
@@ -396,7 +432,9 @@ For example, if you wanted to make a text input field required, you can just add
   <input type="text" placeholder="cat photo URL" required>
   <button type="submit">Submit</button>
 </form>
-Create a Set of Radio Buttons
+
+
+# Create a Set of Radio Buttons
 You can use radio buttons for questions where you want the user to only give you one answer.
 
 Radio buttons are a type of input. They should all be nested in their own label element. Furthermore, all related radio buttons should have the same name attribute.
@@ -409,7 +447,9 @@ Here's an example of a radio button: <label><input type="radio" name="indoor-out
   <input type="text" placeholder="cat photo URL" required>
   <button type="submit">Submit</button>
 </form>
-Create a Set of Checkboxes
+
+
+# Create a Set of Checkboxes
 Checkboxes are a type of input.
 
 Each of your checkboxes should be nested within its own label element.
@@ -425,7 +465,9 @@ Here's an example of a checkbox: <label><input type="checkbox" name="personality
   <input type="text" placeholder="cat photo URL" required>
   <button type="submit">Submit</button>
 </form>
-Check Radio Buttons and Checkboxes by Default
+
+
+# Check Radio Buttons and Checkboxes by Default
 You can set a checkbox or radio button to be checked by default using the checked attribute.
 
 To do this, just add the word "checked" to the inside of an input element. For example, <input type="radio" name="test-name" checked>.
@@ -439,7 +481,9 @@ To do this, just add the word "checked" to the inside of an input element. For e
   <input type="text" placeholder="cat photo URL" required>
   <button type="submit">Submit</button>
 </form>
-Nest Many Elements within a Single Div Element
+
+
+# Nest Many Elements within a Single Div Element
 The div element, also known as a division element, is a general purpose container for other elements.
 
 The div element is probably the most commonly used HTML element of all. It's useful for passing the CSS of its own class declarations down to all the elements that it contains.
@@ -461,12 +505,15 @@ Just like any other non-self-closing element, you can open a div element with <d
  </ol>
 </div>
 >
-Give a Background Color to a Div Element
+
+
+# Give a Background Color to a Div Element
 You can set an element's background color with the background-color attribute.
 
 For example, if you wanted an element's background color to be green, you'd use .green-background { background-color: green; } within your style element.
 
-Set the ID of an Element
+
+# Set the ID of an Element
 In addition to classes, each HTML element can also have an id attribute.
 
 There are several benefits to using id attributes, and you'll learn more about them once you start using jQuery.
@@ -475,7 +522,8 @@ id attributes should be unique. Browsers won't enforce this, but it is a widely 
 
 Here's an example of how you give your h2 element the id of cat-photo-app: <h2 id="cat-photo-app">
 
-Use an ID Attribute to Style an Element
+
+# Use an ID Attribute to Style an Element
 One cool thing about id attributes is that, like classes, you can style them using CSS.
 
 Here's an example of how you can take your element with the id attribute of cat-photo-element and give it the background color of green.
@@ -491,7 +539,9 @@ HTML elements are essentially little rectangles. Three important attributes cont
   background-color: green;
   padding: 20px;
 }
-Adjust the Margin of an Element
+
+
+# Adjust the Margin of an Element
 An element's margin controls the amount of space between an element's border and surrounding elements.
 
 .green-box {
@@ -499,10 +549,13 @@ An element's margin controls the amount of space between an element's border and
   padding: 20px;
   margin: 20px;
 }
-Add a Negative Margin to an Element
+
+
+# Add a Negative Margin to an Element
 An element's margin controls the amount of space between an element's border and surrounding elements. If you set an element's margin to a negative value, the element will grow larger.
 
-Add Different Padding to Each Side of an Element
+
+# Add Different Padding to Each Side of an Element
 CSS allows you to control the padding of an element on all four sides with padding-top, padding-right, padding-bottom, and padding-left attributes.
 
 .green-box {
@@ -512,7 +565,9 @@ CSS allows you to control the padding of an element on all four sides with paddi
   padding-bottom: 20px;
   padding-left: 40px;
 }
-Add Different Margins to Each Side of an Element
+
+
+# Add Different Margins to Each Side of an Element
 CSS allows you to control the margin of an element on all four sides with margin-top, margin-right, margin-bottom, and margin-left attributes.
 
 Use Clockwise Notation to Specify the Padding of an Element
