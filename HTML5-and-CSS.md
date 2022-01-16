@@ -11,12 +11,10 @@ To pass the test on this challenge, change your h1 element's text to say Hello W
 # Headline with the h2 Element
 
 Add an h2 tag that says "CatPhotoApp" to create a second HTML element below your "Hello World" h1 element.
-
-`<h1>Hello World</h1>`
-`<h2>CatPhotoApp</h2>`
+<h1>Hello World</h1>
+<h2>CatPhotoApp</h2>
 
 ***
-
 
 # Inform with the Paragraph Element
 p elements are the preferred element for normal-sized paragraph text on websites. P is short for "paragraph".
