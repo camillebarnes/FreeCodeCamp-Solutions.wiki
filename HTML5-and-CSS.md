@@ -24,6 +24,7 @@ You can create a p element like so: <p>I'm a p tag!</p>.
 <h1>Hello World</h1>
 <h2>CatPhotoApp</h2>
 <p>Hello Paragraph</p>
+
 ***
 
 
@@ -36,6 +37,7 @@ Using <!-- text -->
 You can easily uncomment by just removing the comment elements.
 
 ***
+
 
 # Comment out HTML
 Commenting is a way that you can leave comments within your code without affecting the code itself.
@@ -67,6 +69,7 @@ lorem ipsum text has been used as placeholder text by typesetters since the 16th
 <p>Kitty ipsum dolor sit amet, shed everywhere shed everywhere stretching attack your ankles chase the red dot, hairball run catnip eat the grass sniff.</p>
 
 ***
+
 
 # Delete HTML Elements
 Deleting elements is very simple. All you have to do is remove everything from the opening to the closing of the element and it will be removed. No extra code is needed.
@@ -102,6 +105,8 @@ h2{
 
 <p>Kitty ipsum dolor sit amet, shed everywhere shed everywhere stretching attack your ankles chase the red dot, hairball run catnip eat the grass sniff.</p>
 
+***
+
 
 # Use a CSS Class to Style an Element
 Classes are reusable styles that can be added to HTML elements. You can apply a class to an HTML element like this: <h2 class="blue-text">CatPhotoApp</h2>.
@@ -118,6 +123,8 @@ Note that in your CSS style element, classes should start with a period. In your
 
 <p>Kitty ipsum dolor sit amet, shed everywhere shed everywhere stretching attack your ankles chase the red dot, hairball run catnip eat the grass sniff.</p>
 
+***
+
 
 # Style Multiple Elements with a CSS Class
 You can attach classes to HTML elements by using class="your-class-here" within the relevant element's opening tag.
@@ -133,6 +140,8 @@ CSS selectors require a period at the beginning like this: .blue-text { color: b
 <h2 class="red-text">CatPhotoApp</h2>
 
 <p class="red-text">Kitty ipsum dolor sit amet, shed everywhere shed everywhere stretching attack your ankles chase the red dot, hairball run catnip eat the grass sniff.</p>
+
+***
 
 
 # Change the Font Size of an Element
@@ -151,6 +160,9 @@ Font size is controlled by the font-size CSS attribute, like this: h1 { font-siz
 
 <p class="red-text">Kitty ipsum dolor sit amet, shed everywhere shed everywhere stretching attack your ankles chase the red dot, hairball run catnip eat the grass sniff.</p>
 <p >Purr jump eat the grass rip the couch scratched sunbathe, shed everywhere rip the couch sleep in the sink fluffy fur catnip scratched.</p>
+
+***
+
 
 
 # Set the Font Family of an Element
@@ -173,6 +185,8 @@ For example, if you wanted to set your h2 element's font to Sans-serif, you woul
 
 <p class="red-text">Kitty ipsum dolor sit amet, shed everywhere shed everywhere stretching attack your ankles chase the red dot, hairball run catnip eat the grass sniff.</p>
 <p>Purr jump eat the grass rip the couch scratched sunbathe, shed everywhere rip the couch sleep in the sink fluffy fur catnip scratched.</p>
+
+***
 
 
 # Import a Google Font
@@ -198,6 +212,8 @@ To import a font from Google or any other site, this is the format that you shou
 
 <p class="red-text">Kitty ipsum dolor sit amet, shed everywhere shed everywhere stretching attack your ankles chase the red dot, hairball run catnip eat the grass sniff.</p>
 <p class="red-text">Purr jump eat the grass rip the couch scratched sunbathe, shed everywhere rip the couch sleep in the sink fluffy fur catnip scratched.</p>
+
+***
 
 
 # Specify How Fonts Should Degrade
@@ -225,6 +241,7 @@ For example, if you wanted an element to use the Helvetica font, but also degrad
 
 <p class="red-text">Kitty ipsum dolor sit amet, shed everywhere shed everywhere stretching attack your ankles chase the red dot, hairball run catnip eat the grass sniff.</p>
 <p class="red-text">Purr jump eat the grass rip the couch scratched sunbathe, shed everywhere rip the couch sleep in the sink fluffy fur catnip scratched.</p>
+***
 
 
 # Add Images to your Website
@@ -253,6 +270,7 @@ An example of this would be <img src="www.your-image-source.com/your-image.jpg">
 <p class="red-text">Kitty ipsum dolor sit amet, shed everywhere shed everywhere stretching attack your ankles chase the red dot, hairball run catnip eat the grass sniff.</p>
 <p class="red-text">Purr jump eat the grass rip the couch scratched sunbathe, shed everywhere rip the couch sleep in the sink fluffy fur catnip scratched.</p>
 
+***
 
 # Size your Images
 CSS has an attribute called width that controls an element's width. Just like with fonts, we'll use px (pixels) to specify the image's width.
@@ -286,6 +304,7 @@ For example, if we wanted to create a CSS class called larger-image that gave HT
 <p class="red-text">Kitty ipsum dolor sit amet, shed everywhere shed everywhere stretching attack your ankles chase the red dot, hairball run catnip eat the grass sniff.</p>
 <p class="red-text">Purr jump eat the grass rip the couch scratched sunbathe, shed everywhere rip the couch sleep in the sink fluffy fur catnip scratched.</p>
 
+***
 
 # Add Borders Around your Elements
 CSS borders have attributes like style, color and width.
@@ -324,6 +343,8 @@ For example, if we wanted to create a red, 5 pixel border around an HTML element
 
 <p class="red-text">Kitty ipsum dolor sit amet, shed everywhere shed everywhere stretching attack your ankles chase the red dot, hairball run catnip eat the grass sniff.</p>
 <p class="red-text">Purr jump eat the grass rip the couch scratched sunbathe, shed everywhere rip the couch sleep in the sink fluffy fur catnip scratched.</p>
+
+***
 
 
 # Add Rounded Corners with a Border Radius
