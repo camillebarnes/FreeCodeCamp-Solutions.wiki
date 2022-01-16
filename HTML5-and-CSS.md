@@ -16,7 +16,7 @@ Add an h2 tag that says "CatPhotoApp" to create a second HTML element below your
 `<h2>CatPhotoApp</h2>`
 
 ***
-Inform with the Paragraph Element
+# Inform with the Paragraph Element
 p elements are the preferred element for normal-sized paragraph text on websites. P is short for "paragraph".
 
 You can create a p element like so: <p>I'm a p tag!</p>.
