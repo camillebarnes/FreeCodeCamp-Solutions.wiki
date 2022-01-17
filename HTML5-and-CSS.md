@@ -11,8 +11,9 @@ To pass the test on this challenge, change your h1 element's text to say Hello W
 # Headline with the h2 Element
 You can create different levels of Heading elements by using h1, h2, h3, h4, h5, h6 which will result on different sizes.
 Add an h2 tag that says "CatPhotoApp" to create a second HTML element below your "Hello World" h1 element.
-"<h1>Hello World</h1>"
-"<h2>CatPhotoApp</h2>"
+
+<h1>Hello World</h1>
+<h2>CatPhotoApp</h2>
 
 ***
 
